@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 :root {
+  --font-inter: Arial;
+  --font-playfair: Georgia;
   --bg: #FBF6EE;
   --surface: #FFFFFF;
   --accent: #8B5E3C;
